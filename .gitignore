@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Checkpoints (large files)
+DEM/checkpoints/
+
+# Training outputs and visualizations
+DEM/training/
+
+# Datasets (large files — add your own data locally)
+datasets/
+
+# App-specific files (part of the Interfaz-3 GUI app, not needed for standalone use)
+test_interfaz.py
+utils_interfaz.py
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
